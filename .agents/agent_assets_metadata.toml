@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "3DoICjK4PRDPOIxUY-iNc"
+uri = "file://artifacts/web/public/images/hero.png"
+type = "image"
+title = "warm modern architectural interior"
+
+[[generated]]
+id = "AZ8yhLt3wPfZtQofNja0a"
+uri = "file://artifacts/web/public/images/feature1.png"
+type = "image"
+title = "hands working at desk"
+
+[[generated]]
+id = "YXfrwK8ZbxaQWY9XUXmoV"
+uri = "file://artifacts/web/public/images/feature2.png"
+type = "image"
+title = "abstract elegant still life"
